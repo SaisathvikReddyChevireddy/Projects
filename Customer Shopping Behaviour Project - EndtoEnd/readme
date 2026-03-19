@@ -1,0 +1,30 @@
+Customer Shopping Behavior Analysis
+This project provides an end-to-end data analysis of 3,900 consumer transactions, transforming raw retail data into actionable business intelligence. It covers the entire data lifecycle: from ETL and cleaning in Python to relational modeling in PostgreSQL and interactive visualization in Power BI.
+🚀 Project Overview
+The goal was to identify key drivers of consumer decisions—such as discounts, subscription status, and demographics—to optimize marketing strategies and improve customer retention.
+🛠️ Tech Stack
+
+* Data Processing: Python (Pandas, NumPy)
+* Database: PostgreSQL
+* Visualization: Power BI
+* Version Control: Git
+
+📈 Key Insights & Results
+
+* Revenue Drivers: Male customers contributed significantly higher total revenue (~$157k) compared to female customers (~$75k).
+* Customer Segmentation: Identified a massive "Loyal" segment of 3,116 customers, providing a primary target for retention programs.
+* Demographic Trends: "Young Adults" emerged as the highest revenue-generating age group ($62,143).
+* Operational Metrics: Maintained an average purchase amount of $59.76 and an average review rating of 3.75 across all categories.
+
+📂 Repository Structure
+
+* data/: Raw and cleaned datasets.
+* scripts/: Python notebooks for data cleaning, imputation, and feature engineering (e.g., age_group binning)
+* sql/: PostgreSQL queries for revenue analysis, shipping type comparisons, and customer classification
+* dashboard/: Power BI .pbix file featuring interactive demographics and sales trends
+
+💡 Business Recommendations
+
+* Boost Subscriptions: Use targeted promotions for the 73% of non-subscribers to increase long-term LTV.
+* Targeted Marketing: Focus high-budget campaigns on "Young Adult" and "Middle-aged" segments who drive the bulk of revenue.
+* Shipping Optimization: Promote Express shipping to high-value users to increase average order value.
